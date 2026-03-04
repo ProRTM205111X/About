@@ -166,6 +166,60 @@
   </tr>
 </table>
 
+### 音乐兴趣内容
+
+<table border="1">
+  <tr>
+    <td>游戏/频率</td>
+    <td>高</td>
+    <td>中</td>
+    <td>低</td>
+    <td>无</td>
+  </tr>
+  <tr>
+    <td>FL Studio</td>
+    <td></td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>MIDI</td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>钢琴曲</td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>BM</td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>手机MIDI</td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>其它</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>是</td>
+  </tr>
+</table>
+
 ### 游戏兴趣内容
 
 <table border="1">
@@ -205,7 +259,6 @@
     <td></td>
   </tr>
   <tr>
-  <tr>
     <td>蔚蓝档案</td>
     <td></td>
     <td>是</td>
@@ -233,3 +286,5 @@
     <td></td>
   </tr>
 </table>
+
+# Coming soon!
