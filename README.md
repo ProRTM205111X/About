@@ -1,9 +1,8 @@
-介绍
-===============
+# 介绍
 
 ## 大家好，我是Pro Refresh，这是我的介绍
 
-本人的发布内容
+本人的发布视频内容
 ===============
 
 <table border="1">
@@ -23,13 +22,6 @@
   </tr>
   <tr>
     <td>生活</td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>搞笑</td>
     <td></td>
     <td></td>
     <td>是</td>
@@ -65,7 +57,7 @@
   </tr>
 </table>
 
-本人的兴趣内容
+本人的兴趣观看内容
 ===============
 
 <table border="1">
@@ -88,13 +80,6 @@
     <td></td>
     <td>是</td>
     <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>搞笑</td>
-    <td></td>
-    <td></td>
-    <td>是</td>
     <td></td>
   </tr>
   <tr>
@@ -124,5 +109,127 @@
     <td></td>
     <td></td>
     <td>是</td>
+  </tr>
+</table>
+
+### 生活兴趣内容
+
+<table border="1">
+  <tr>
+    <td>生活/频率</td>
+    <td>高</td>
+    <td>中</td>
+    <td>低</td>
+    <td>无</td>
+  </tr>
+  <tr>
+    <td>Vlog</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>是</td>
+  </tr>
+  <tr>
+    <td>记录</td>
+    <td></td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>搞笑</td>
+    <td></td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>三农</td>
+    <td></td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>出行</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>是</td>
+  </tr>
+  <tr>
+    <td>其它</td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+### 游戏兴趣内容
+
+<table border="1">
+  <tr>
+    <td>游戏/频率</td>
+    <td>高</td>
+    <td>中</td>
+    <td>低</td>
+    <td>无</td>
+  </tr>
+  <tr>
+    <td>我的世界</td>
+    <td>是</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>泰拉瑞亚</td>
+    <td>是</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>原神</td>
+    <td></td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>崩铁</td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+  <tr>
+    <td>蔚蓝档案</td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+    <td></td>
+  </tr>
+    <td>NIKKE</td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>音游</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>是</td>
+  </tr>
+  <tr>
+    <td>其它</td>
+    <td></td>
+    <td>是</td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
