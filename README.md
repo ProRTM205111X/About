@@ -1,290 +1,100 @@
-# 介绍
+# About me 
+### Hi guys, I am Pro Refresh
 
-## 大家好，我是Pro Refresh，这是我的介绍
+### Birth: 2005.11.1
+### Gender: Male
+### Disad: Rarely communicate or speak
 
-本人的发布视频内容
-===============
+## Clip app used
+<ul>
+  <li>Adobe Premiere</li>
+  <li>VN (Less)</li>
+</ul>
 
-<table border="1">
-  <tr>
-    <td>内容/频率</td>
-    <td>高</td>
-    <td>中</td>
-    <td>低</td>
-    <td>无</td>
-  </tr>
-  <tr>
-    <td>音乐</td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>生活</td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>科技</td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>鬼畜</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-  </tr>
-  <tr>
-    <td>游戏</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-  </tr>
-  <tr>
-    <td>直播</td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-  </tr>
-</table>
+## I like
+<ul>
+  <li>Collect older device</li>
+    <ol>
+      <li>Phone</li>
+      <li>Tablet</li>
+      <li>Laptop</li>
+    </ol>
+  <li>Various</li>
+    <ol>
+      <li>Fixer device</li>
+      <li>Flash device</li>
+      <li>Phone crash</li>
+      <li>Sys and app doing bug</li>
+    </ol>
+  <li>Music</li>
+    <ol>
+      <li>Black MIDI/li>
+      <li>Phone ringtone</li>
+      <li>Dark MIDI</li>
+      <li>Light MIDI</Li>
+    </ol>
+  <li>OS</li>
+    <ol>
+      <li>Android</li>
+        <ol>
+          <li>ColorOS</li>
+          <li>MIUI</li>
+          <li>LinageOS</li>
+          <li>PixeiOS</li>
+          <li>RisingOS</li>
+        </ol>
+      <li>Windows</li>
+        <ol>
+          <li>7</li>
+          <li>8</li>
+          <li>10</li>
+          <li>11</li>
+        </ol>
+    </ol>
+  <li>Anime</li>
+</ul>
 
-本人的兴趣观看内容
-===============
+### Game
+<ul>
+  <li>Minecraft</li>
+  <li>Terraria</li>
+  <li>Hokai Sart Rail</li>
+  <li>NIKKE</li>
+  <li>Arknights</li>
+  <li>Blue Archive</li>
+  <li>Genshin Impact</li>
+  <Li>Other platform emu</Li>
+    <ol>
+      <li>Flash</li>
+      <li>Symbian</li>
+      <li>java</li>
+      <li>NES and SFC</li>
+    </ol>
+</ul>
 
-<table border="1">
-  <tr>
-    <td>内容/频率</td>
-    <td>高</td>
-    <td>中</td>
-    <td>低</td>
-    <td>无</td>
-  </tr>
-  <tr>
-    <td>音乐</td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>生活</td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>科技</td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>鬼畜</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-  </tr>
-  <tr>
-    <td>游戏</td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>直播</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-  </tr>
-</table>
+## Social contact
 
-### 生活兴趣内容
+### QQ: 3074506056
+### WeChat: prortm211bilibiliyt
+### Discord: - from ytb about!
+### Facebook: - from ytb about!
 
-<table border="1">
-  <tr>
-    <td>生活/频率</td>
-    <td>高</td>
-    <td>中</td>
-    <td>低</td>
-    <td>无</td>
-  </tr>
-  <tr>
-    <td>Vlog</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-  </tr>
-  <tr>
-    <td>记录</td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>搞笑</td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>三农</td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>出行</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-  </tr>
-  <tr>
-    <td>其它</td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
+### You can add if there is a matter; if not, please do not add! or can DM
 
-### 音乐兴趣内容
+## Blog
+<ul>
+  <li>Bilibili@Pro_Refresh2005 (CorrectActivateUsing,TaskSchedule)</li>
+  <li>Github@ProRTM205111X (Correct)</li>
+  <li>YouKu@bili_tianbaoP (UseLessed,TaskSchedule)</li>
+  <li>RedNote@SYSTEM-PRTM-20511X (UseLessed)</li>
+  <li>Pixiv@baoP211 tian (UseLessed)</li>
+  <li>YouTube@ProRTM211bili (ActivateUsing)</li>
+  <li>Bili SA@Pro RTM 211 YT (UseLessed)</li>
+  <li>Kwai CN@Pro_RTM_211 (OccasionallyUse,TaskSchedule)</li>
+  <li>Acfun powered by Kwai platform is samename (UseLessed)</li>
+  <li>Weibo@YT_Pro_RTM_211 (OccasionallyUse,TaskSchedule)</li>
+</ul>
 
-<table border="1">
-  <tr>
-    <td>游戏/频率</td>
-    <td>高</td>
-    <td>中</td>
-    <td>低</td>
-    <td>无</td>
-  </tr>
-  <tr>
-    <td>FL Studio</td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>MIDI</td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>钢琴曲</td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>BM</td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>手机MIDI</td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>其它</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-  </tr>
-</table>
-
-### 游戏兴趣内容
-
-<table border="1">
-  <tr>
-    <td>游戏/频率</td>
-    <td>高</td>
-    <td>中</td>
-    <td>低</td>
-    <td>无</td>
-  </tr>
-  <tr>
-    <td>我的世界</td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>泰拉瑞亚</td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>原神</td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>崩铁</td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>蔚蓝档案</td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-  </tr>
-    <td>NIKKE</td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>音游</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td>是</td>
-  </tr>
-  <tr>
-    <td>其它</td>
-    <td></td>
-    <td>是</td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
-
-# Coming soon!
+### Channl rule，click my repo here
+### If you have any questions or opinions about my introduction, pls dm me.
+## - Updated about at 2026.3.12
